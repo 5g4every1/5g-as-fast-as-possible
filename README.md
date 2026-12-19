@@ -85,6 +85,10 @@ Program sim cards :o
 you can buy sim readers Pc adarpters and the card itself from Sysmocom linked above in the shopping section
 
 
+https://github.com/Easy5GCore/EasyIMS
+
+use an ESP32 as a LTE modem!
+
 
 
 Stuff you might find useful
