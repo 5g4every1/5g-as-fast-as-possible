@@ -21,6 +21,8 @@ The core network: This is essentially the compute and netowkring side of your ne
 
 enodeb: This is essentially the part that "drives" the actuall radios that phones connect to it connects to the core network
 
+Often times people use an SDR this is a software defined radio instead of a Enode B this is because not only are femtocells from companys like baicells extremley gatekept they often are locked to a CBRS system that will not work in countrys outside the us or has some other lock attached to it 
+
 Very useful learning resources
 https://www.telecomtrainer.com/
 
@@ -36,6 +38,17 @@ https://open5gs.org/open5gs/docs/hardware/01-genodebs/
 https://open5gs.org/open5gs/docs/guide/01-quickstart/
 https://open5gs.org/open5gs/docs/tutorial/01-your-first-lte/
 Open5gs is a new open source core network that bacicallt is the all in one server core to power your core network and this connects and drives ur radios very easy to use. the rakwireless all in one 5g is powererd by this but they set it up for you
+
+Open5gs is by far the most used and real world teseted id recommend this one espically since it supports 4g and 5g not just 5g like free5gc despite having a worse webui
+
+# actually getting started + more projects
+The stack id personally reccomend is Open5gs since its the most rael world tested and compatible running on a server connected to a compatible SDR via SRSran and sim cards from sysmocom.
+
+SRS ran https://www.srsran.com/
+This is essentially what drives your SDR you can read about SDRs above sadly they might be needed despite not being intended to host cellular
+
+https://github.com/Easy5GCore/EasyIMS
+Add VOLTE wifi calling and various other nice to haves to your private 5g netowrk all managed with a web ui only compatabile with open5gs!
 
 Skill level Easiest of all ✅
 https://firecell.io/orion-5g/
@@ -62,6 +75,7 @@ a relitivley unpopular garbage hard to use poorly documented mobile core alterna
 Sadly most radios are only purchasable through ebay or other used markets however here are some vendors and thier sites as well as some software they use to configue it
 
 WIP
+
 
 
 Useful tools:
